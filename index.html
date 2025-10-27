@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salviamo il Pianeta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Baloo 2', cursive;
+            background: #e0f7f1;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(120deg, #4caf50, #66bb6a);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: #66bb6a;
+            padding: 15px;
+            text-align: center;
+            border-radius: 20px;
+            margin: 20px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.2s, color 0.2s;
+        }
+
+        nav a:hover {
+            color: #fff9c4;
+            transform: scale(1.1);
+        }
+
+        section {
+            padding: 25px 35px;
+            margin: 20px;
+            background: #c8f0d4;
+            border-radius: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2 i {
+            color: #1b5e20;
+        }
+
+        h3 {
+            color: #1b5e20;
+            cursor: pointer;
+            padding: 10px;
+            margin: 15px 0 10px 0;
+            border-radius: 15px;
+            background: #a5d6a7;
+            transition: background 0.3s, transform 0.2s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h3:hover {
+            background: #81c784;
+            transform: translateY(-2px);
+        }
+
+        .panel {
+            display: none;
+            padding: 15px;
+            margin-top: 10px;
+            background: #e8f5e9;
+            border-radius: 15px;
+            line-height: 1.6;
+            animation: fadeIn 0.4s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .highlight {
+            color: #1b5e20;
+            font-weight: bold;
+        }
+
+        a.button-link {
+            display: inline-block;
+            background: #66bb6a;
+            color: white;
+            padding: 12px 20px;
+            margin-top: 10px;
+            text-decoration: none;
+            border-radius: 15px;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        a.button-link:hover {
+            background: #388e3c;
+            transform: scale(1.05);
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        .img-section {
+            max-width: 100%;
+            border-radius: 20px;
+            margin-top: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+
+        .quote-box {
+            background: #a5d6a7;
+            color: #1b5e20;
+            padding: 12px 20px;
+            margin: 15px 0;
+            border-radius: 15px;
+            font-style: italic;
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: linear-gradient(120deg, #4caf50, #66bb6a);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+            box-shadow: 0 -4px 8px rgba(0,0,0,0.2);
+        }
+
+        .cloud-link {
+            display: inline-block;
+            background: #66bb6a;
+            color: white;
+            padding: 15px 30px;
+            margin: 30px auto 50px auto;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2em;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background 0.3s;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .cloud-link:hover {
+            background: #388e3c;
+            transform: scale(1.05);
+        }
+
+        .cloud-link i {
+            font-size: 1.5em;
+        }
+
+        @media (min-width: 768px) {
+            section {
+                padding: 35px 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><i class="fas fa-leaf"></i> Il Pianeta ha bisogno di te</h1>
+    <p>Il cambiamento inizia da te — piccole azioni ogni giorno</p>
+</header>
+
+<nav>
+    <a href="#intro">Introduzione</a>
+    <a href="#impronta">Impronta</a>
+    <a href="#azioni">Azioni</a>
+    <a href="#sostenibilita">Sostenibilità</a>
+</nav>
+
+<!-- Introduzione -->
+<section id="intro">
+    <h2><i class="fas fa-info-circle"></i> Introduzione</h2>
+    <p>Ogni giorno sentiamo frasi come "<span class='highlight'>salvaguardiamo il pianeta</span>" o "<span class='highlight'>preserviamo l'ambiente</span>", ma spesso non ci soffermiamo a riflettere davvero sul loro significato. La sostenibilità ambientale non è solo uno slogan: è una responsabilità concreta che riguarda le nostre scelte quotidiane, dal consumo di energia al modo in cui ci muoviamo e ci alimentiamo.</p>
+    <p>Capire l'impatto delle nostre azioni è il primo passo per fare la differenza. Anche piccoli cambiamenti possono sommare effetti enormi se adottati da tutti.</p>
+    <img src="forestarigogliosa.jpeg" alt="Foresta rigogliosa" class="img-section">
+    <div class="quote-box">"Il pianeta non ha bisogno di eroi. Ha bisogno di persone normali che cambiano abitudini."</div>
+    <h3 onclick="togglePanel('panel-intro')">Approfondimento <i class="fas fa-chevron-down"></i></h3>
+    <div class="panel" id="panel-intro">
+        <p>Riflettere sulle proprie abitudini quotidiane aiuta a sviluppare consapevolezza: ogni scelta ha un impatto sull’ambiente. Spegnere le luci quando non servono, ridurre gli sprechi, preferire prodotti locali e stagionali, utilizzare meno plastica monouso e scegliere trasporti sostenibili sono piccoli gesti quotidiani. Ognuno di questi contribuisce a creare un futuro più sostenibile e consapevole per tutti.</p>
+    </div>
+</section>
+
+<!-- Impronta Ecologica -->
+<section id="impronta">
+    <h2><i class="fas fa-footprints"></i> Cos'è l'Impronta Ecologica?</h2>
+    <p>L’impronta ecologica è un indicatore che misura quante risorse naturali servono per sostenere il nostro stile di vita. Ogni nostra azione — dal cibo che consumiamo al modo in cui ci spostiamo — contribuisce a questa impronta.</p>
+    <p>Ad esempio, mangiare carne richiede molta acqua ed energia, mentre usare l’auto quotidianamente aumenta notevolmente le emissioni di CO₂.</p>
+    <img src="improntaecologica.jpeg" alt="Impronta ecologica" class="img-section">
+    <div class="quote-box">"L’Overshoot Day è il giorno in cui consumiamo tutte le risorse rinnovabili che la Terra può rigenerare in un anno."</div>
+    <h3 onclick="togglePanel('panel-impronta')">Approfondimento <i class="fas fa-chevron-down"></i></h3>
+    <div class="panel" id="panel-impronta">
+        <p>Ogni anno l’Overshoot Day arriva sempre prima: nel 2025 in Italia è caduto a inizio maggio. Questo significa che in soli cinque mesi abbiamo consumato tutte le risorse rinnovabili che la Terra impiega 12 mesi a rigenerare. Possiamo ridurre la nostra impronta scegliendo prodotti locali, riducendo carne e sprechi, utilizzando trasporti pubblici o biciclette, limitando consumi energetici superflui e aumentando consapevolezza nella nostra vita quotidiana.</p>
+    </div>
+</section>
+
+<!-- Azioni quotidiane -->
+<section id="azioni">
+    <h2><i class="fas fa-lightbulb"></i> Le Nostre Azioni Quotidiane</h2>
+    <p>Non serve rinunciare a tutto: bastano piccoli cambiamenti costanti per fare la differenza.</p>
+    <ul>
+        <li><i class="fas fa-bolt"></i> <strong>Energia:</strong> spegnere luci e dispositivi, scegliere fonti rinnovabili, ridurre l’uso di elettricità. Anche un piccolo risparmio quotidiano si somma a grandi effetti globali.</li>
+        <li><i class="fas fa-carrot"></i> <strong>Alimentazione:</strong> ridurre il consumo di carne e preferire prodotti locali o di stagione. Ogni scelta riduce l’impatto sull’ambiente e aiuta a preservare le risorse naturali.</li>
+        <li><i class="fas fa-bicycle"></i> <strong>Trasporti:</strong> usare bici, treno, bus o car sharing. Non serve eliminare completamente l’auto, ma scegliere alternative più sostenibili migliora la qualità dell’aria.</li>
+        <li><i class="fas fa-recycle"></i> <strong>Rifiuti:</strong> riciclare, riutilizzare e ridurre gli sprechi. Ogni oggetto riutilizzato o riciclato riduce l’inquinamento e conserva risorse preziose.</li>
+    </ul>
+    <img src="biciecologica.jpeg" alt="Azioni quotidiane" class="img-section">
+    <h3 onclick="togglePanel('panel-azioni')">Approfondimento <i class="fas fa-chevron-down"></i></h3>
+    <div class="panel" id="panel-azioni">
+        <p>Puoi iniziare con piccoli gesti: spegnere le luci quando esci da una stanza, portare una borraccia riutilizzabile, camminare o andare in bici per brevi spostamenti, riciclare correttamente e preferire prodotti a km 0. Questi comportamenti quotidiani, se adottati da tutti, possono ridurre significativamente l’impatto ambientale globale.</p>
+    </div>
+</section>
+
+<!-- Sostenibilità -->
+<section id="sostenibilita">
+    <h2><i class="fas fa-seedling"></i> Sostenibilità Ambientale</h2>
+    <p>Essere sostenibili significa essere consapevoli, non perfetti. Ogni scelta responsabile riduce lo spreco di risorse e migliora la qualità della vita per tutti. La Terra è la nostra casa: se tutti vivessero come te, quante Terre servirebbero?</p>
+    <img src="ciliegio.jpeg" alt="Sostenibilità" class="img-section">
+    <div class="quote-box">"Da domani, prova a cambiare una sola cosa. Una. Falla ogni giorno per una settimana. Non cambierai il mondo da solo, ma sarai quello che ha iniziato."</div>
+    <h3 onclick="togglePanel('panel-sostenibilita')">Approfondimento <i class="fas fa-chevron-down"></i></h3>
+    <div class="panel" id="panel-sostenibilita">
+        <p>Inizia con piccoli obiettivi: ridurre il consumo di plastica, preferire mezzi sostenibili, fare scelte alimentari più consapevoli. Il cambiamento quotidiano genera un effetto cumulativo enorme e ispira chi ti sta vicino.</p>
+    </div>
+</section>
+
+<!-- Nuvola cliccabile -->
+<a href="https://www.footprintcalculator.org" target="_blank" class="cloud-link">
+    <i class="fas fa-cloud"></i> Scopri la tua impronta ecologica!
+</a>
+
+<footer>
+    &copy; 2025 Tutela dell'Ambiente
+</footer>
+
+<script>
+    function togglePanel(id) {
+        const panel = document.getElementById(id);
+        panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
+="fas fa-bicycle"></i> <strong>Trasporti:</strong> usare bici, treno, bus o car sharing. Non serve eliminare completamente l’auto, ma scegliere alternative più 
